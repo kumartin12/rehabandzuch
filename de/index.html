@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REHA Martin Bandžuch – Physiotherapie in Domažlice (Taus)</title>
+<meta name="description" content="Physiotherapiepraxis von Martin Bandžuch in Domažlice (Taus), Tschechien. Physiotherapie, vestibuläre Rehabilitation, Stoßwellentherapie, Lasertherapie und lokale Kryotherapie. Termine unter +420 736 412 754.">
+<meta property="og:title" content="REHA Martin Bandžuch – Physiotherapie in Domažlice (Taus)">
+<meta property="og:description" content="Physiotherapie, vestibuläre Rehabilitation, Stoßwelle, Laser und lokale Kryotherapie in Domažlice (Taus).">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../img/logo.png">
+<meta name="theme-color" content="#232b5c">
+<link rel="alternate" hreflang="cs" href="../">
+<link rel="alternate" hreflang="de" href="./">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physiotherapy",
+  "name": "REHA Martin Bandžuch – Physiotherapiepraxis",
+  "telephone": "+420736412754",
+  "email": "martinbandzuch@seznam.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Baldovská 583",
+    "postalCode": "344 01",
+    "addressLocality": "Domažlice",
+    "addressCountry": "CZ"
+  }
+}
+</script>
+<style>
+  :root{
+    --navy:#232b5c;
+    --navy-deep:#1a2048;
+    --green:#1f6f45;
+    --lime:#8cc63f;
+    --sky:#4cc0ec;
+    --ink:#1d2340;
+    --muted:#5b6283;
+    --line:#e3e6ef;
+    --paper:#f6f7fb;
+    --white:#fff;
+    --radius:18px;
+    --shadow:0 10px 30px -12px rgba(26,32,72,.25);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{margin:0;font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.2;margin:0 0 .5em;color:var(--navy)}
+  h2{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-.01em}
+  h3{font-size:1.15rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:var(--green)}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  .eyebrow{display:inline-block;font-family:Montserrat,sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:.8em}
+  section{padding:88px 0}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+  .brand img{height:46px;width:auto}
+  .brand b{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:1.05rem;line-height:1.1;letter-spacing:.02em}
+  .brand b span{color:var(--green)}
+  .brand small{display:block;font-size:.8rem;color:var(--muted);line-height:1.2}
+  .menu{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+  .menu a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.98rem}
+  .menu a:hover{color:var(--green)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:700;font-size:.95rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease, background .15s}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{background:var(--lime);color:var(--navy-deep)}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 20px -8px rgba(140,198,63,.8)}
+  .btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .menu .btn{color:var(--navy-deep);padding:10px 18px}
+  .lang{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;font-family:Montserrat,sans-serif;font-size:.8rem;font-weight:700}
+  .lang a,.lang span{padding:6px 10px;text-decoration:none;color:var(--muted)}
+  .lang span{background:var(--navy);color:#fff}
+  .lang a:hover{color:var(--green)}
+  .burger{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--navy)}
+  .burger svg{width:28px;height:28px}
+
+  /* hero */
+  .hero{position:relative;background:var(--navy);color:#fff;padding:96px 0 110px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(700px 400px at 85% 20%,rgba(76,192,236,.18),transparent 60%),
+      radial-gradient(600px 400px at 0% 100%,rgba(140,198,63,.14),transparent 60%)}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .hero h1{color:#fff;font-size:clamp(2.2rem,5.2vw,3.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.35em}
+  .hero h1 .reha{display:block;color:var(--lime);font-size:.55em;letter-spacing:.18em;margin-bottom:.3em}
+  .hero h1 .name{color:var(--sky)}
+  .hero .lead{font-size:1.2rem;color:rgba(255,255,255,.82);max-width:34em;margin-bottom:1.8em}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+  .tags li{font-size:.9rem;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.9)}
+  .seal{justify-self:center;width:min(360px,100%);aspect-ratio:1;border-radius:50%;background:#fff;padding:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5),0 0 0 10px rgba(255,255,255,.06)}
+  .seal img{width:100%;height:100%;object-fit:contain}
+
+  /* services */
+  .services{background:var(--paper)}
+  .sec-head{max-width:640px;margin-bottom:48px}
+  .sec-head p{color:var(--muted);font-size:1.1rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;transition:transform .2s ease, box-shadow .2s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .card .ico{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:rgba(31,111,69,.09);color:var(--green);margin-bottom:18px}
+  .card .ico svg{width:28px;height:28px}
+  .card p{color:var(--muted);margin:0}
+  .card.feature{background:var(--navy);border-color:var(--navy);color:#fff}
+  .card.feature h3{color:#fff}
+  .card.feature p{color:rgba(255,255,255,.78)}
+  .card.feature .ico{background:rgba(140,198,63,.16);color:var(--lime)}
+  .card.feature a{color:var(--lime);font-weight:600}
+
+  /* about */
+  .about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .about-visual{position:relative;border-radius:24px;background:linear-gradient(160deg,var(--paper),#e9f3ec);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden}
+  .about-visual img{width:46%;opacity:.95}
+  .about-visual::after{content:"";position:absolute;width:140%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(35,43,92,.08);box-shadow:0 0 0 60px rgba(35,43,92,.025),0 0 0 120px rgba(35,43,92,.02)}
+  .checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+  .checks li{display:flex;gap:14px;align-items:flex-start}
+  .checks svg{flex:none;width:24px;height:24px;color:var(--green);margin-top:2px}
+
+  /* steps */
+  .steps{background:var(--paper)}
+  .step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s;list-style:none;padding:0;margin:0}
+  .step-list li{position:relative;background:#fff;border-radius:var(--radius);padding:28px 24px;border:1px solid var(--line)}
+  .step-list li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:Montserrat,sans-serif;font-weight:800;font-size:2rem;color:var(--lime);display:block;margin-bottom:8px;line-height:1}
+  .step-list p{color:var(--muted);margin:0;font-size:1rem}
+
+  /* contact */
+  .contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+  .contact-card{background:var(--navy);color:#fff;border-radius:24px;padding:44px 40px;display:flex;flex-direction:column}
+  .contact-card h2{color:#fff}
+  .contact-card .eyebrow{color:var(--lime)}
+  .phone{display:flex;align-items:center;gap:14px;font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(1.8rem,4vw,2.4rem);color:var(--lime);text-decoration:none;margin:10px 0 28px;letter-spacing:.01em}
+  .phone svg{width:34px;height:34px}
+  .info{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:18px}
+  .info li{display:flex;gap:14px;align-items:flex-start;color:rgba(255,255,255,.9)}
+  .info svg{flex:none;width:22px;height:22px;color:var(--sky);margin-top:3px}
+  .info a{color:#fff}
+  .note{margin-top:auto;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.07);font-size:.98rem;color:rgba(255,255,255,.85)}
+  .map{border-radius:24px;overflow:hidden;min-height:420px;border:1px solid var(--line);background:var(--paper)}
+  .map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+  /* booking form */
+  .booking .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+  .booking .sec-head{margin-bottom:0}
+  .booking aside ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px;color:var(--muted)}
+  .booking aside li{display:flex;gap:12px}
+  .booking aside li svg{flex:none;width:22px;height:22px;color:var(--green);margin-top:3px}
+  form.book{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field.full{grid-column:1/-1}
+  .field label{font-weight:600;font-size:.95rem;color:var(--navy)}
+  .field label .req{color:#c0392b}
+  .field input,.field select,.field textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;transition:border-color .15s, box-shadow .15s, background .15s}
+  .field textarea{min-height:110px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 4px rgba(31,111,69,.12)}
+  .consent{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--muted)}
+  .consent input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:none}
+  .form-foot{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .form-foot button{border:0;cursor:pointer}
+  .form-foot button[disabled]{opacity:.6;cursor:wait}
+  .form-foot small{color:var(--muted);font-size:.9rem}
+  .form-msg{grid-column:1/-1;display:none;padding:14px 16px;border-radius:12px;font-weight:600}
+  .form-msg.ok{display:block;background:#e9f6ec;color:var(--green)}
+  .form-msg.err{display:block;background:#fdecea;color:#a93226}
+  .hp{position:absolute;left:-9999px}
+  @media (max-width:960px){.booking .wrap{grid-template-columns:1fr;gap:32px}}
+  @media (max-width:600px){form.book{grid-template-columns:1fr;padding:24px 20px}}
+
+  footer{background:var(--navy-deep);color:rgba(255,255,255,.7);padding:36px 0;font-size:.95rem}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  footer a{color:rgba(255,255,255,.9)}
+  footer b{color:#fff;font-family:Montserrat,sans-serif}
+  footer .credit{flex-basis:100%;text-align:center;padding-top:18px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;color:rgba(255,255,255,.5)}
+  footer .credit a{color:rgba(255,255,255,.75);text-decoration:none}
+  footer .credit a:hover{color:var(--lime)}
+
+  /* mobile call bar */
+  .callbar{display:none}
+
+  @media (max-width:960px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .step-list{grid-template-columns:repeat(2,1fr)}
+    .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+    .seal{width:min(260px,70%);grid-row:1}
+    .about-visual{aspect-ratio:16/9}
+    .about-visual img{width:22%}
+  }
+  @media (max-width:1060px){
+    .burger{display:block}
+    .menu{position:fixed;inset:70px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 20px;transform:translateY(-120%);transition:transform .25s ease;box-shadow:var(--shadow)}
+    .menu.open{transform:none}
+    .menu li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+    .menu li:last-child a{border:0;margin-top:14px;justify-content:center}
+    .menu .lang-item{padding:14px 0 0}
+    .menu .lang a,.menu .lang span{display:inline-block;padding:8px 16px;border:0}
+  }
+  @media (max-width:600px){
+    body{font-size:17px}
+    section{padding:64px 0}
+    .wrap{padding:0 16px}
+    .hero{padding:56px 0 72px}
+    .grid,.step-list{grid-template-columns:1fr}
+    .brand small{display:none}
+    .contact-card{padding:32px 24px}
+    .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+    footer{padding-bottom:96px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="REHA Martin Bandžuch – Startseite">
+      <img src="../img/emblem.png" alt="">
+      <div><b>REHA <span>Bandžuch</span></b><small>Physiotherapiepraxis · Domažlice (Taus)</small></div>
+    </a>
+    <button class="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#ueber-mich">Über mich</a></li>
+      <li><a href="#ablauf">Ablauf</a></li>
+      <li><a href="#termin">Termin</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li class="lang-item"><div class="lang" aria-label="Sprache"><a href="../index.html" hreflang="cs" lang="cs">CZ</a><span>DE</span></div></li>
+      <li><a class="btn btn-primary" href="tel:+420736412754">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+        +420 736 412 754</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1><span class="reha">REHA</span>Physiotherapeut <span class="name">Martin&nbsp;Bandžuch</span></h1>
+        <p class="lead">Physiotherapiepraxis in Domažlice (Taus), nahe der bayerischen Grenze bei Furth im Wald. Ich helfe Ihnen, Schmerzen loszuwerden, Ihre Beweglichkeit zurückzugewinnen und wieder das zu tun, was Ihnen Freude macht.</p>
+        <ul class="tags">
+          <li>Physiotherapie</li><li>vestibuläre Rehabilitation</li><li>Stoßwelle</li><li>Laser</li><li>lokale Kryotherapie</li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+420736412754">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+            Termin: +420 736 412 754</a>
+          <a class="btn btn-ghost" href="#leistungen">Meine Leistungen</a>
+        </div>
+      </div>
+      <div class="seal"><img src="../img/logo.png" alt="Logo: Rehabilitationspraxis – Physiotherapeut Martin Bandžuch" width="600" height="600"></div>
+    </div>
+  </section>
+
+  <section class="services" id="leistungen">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Leistungen</span>
+        <h2>Wobei ich Ihnen helfe</h2>
+        <p>Jede Behandlung beginnt mit einer gründlichen Untersuchung. Die Methoden wähle ich danach, was Ihr Körper wirklich braucht.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6m0 0-3 7m3-7 3 7M7 10l5-1.5L17 10"/></svg></div>
+          <h3>Physiotherapie</h3>
+          <p>Untersuchung des Bewegungsapparats, manuelle Techniken, Weichteiltechniken und individuell abgestimmte Übungen. Rücken- und Nackenschmerzen, Zustände nach Verletzungen und Operationen, Überlastung.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6a5 5 0 0 1 8 4c0 2-1 3-2 4s-1 2-1 3a3 3 0 0 1-5 2"/><path d="M11 10a1.5 1.5 0 1 1 3 0c0 1-1 1.5-1 2.5"/><path d="M3 12h2M4 8l1.5 1M4 16l1.5-1"/></svg></div>
+          <h3>Vestibuläre Rehabilitation</h3>
+          <p>Gezielte Therapie bei Schwindel, Unsicherheit und Gleichgewichtsstörungen. Übungen, die dem Gehirn helfen, die Signale des Gleichgewichtsorgans wieder richtig zu verarbeiten.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l2-6 3 12 3-9 2 5 2-2h5"/></svg></div>
+          <h3>Stoßwellentherapie</h3>
+          <p>Nicht-invasive Methode bei langanhaltenden Sehnen- und Ansatzbeschwerden – zum Beispiel Fersensporn, Tennisellenbogen, Schulter- oder Achillessehnenschmerzen.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 14 10"/><circle cx="16" cy="8" r="2.5"/><path d="M16 2v2M22 8h-2M20.2 3.8l-1.4 1.4M20.2 12.2l-1.4-1.4"/></svg></div>
+          <h3>Lasertherapie</h3>
+          <p>Die biostimulierende Lasertherapie unterstützt die Gewebeheilung und lindert Schmerzen und Schwellungen. Eine schmerzfreie Anwendung, auch als Ergänzung zur Bewegungstherapie.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11"/><path d="m9.5 3.5 2.5 2 2.5-2M9.5 20.5l2.5-2 2.5 2"/></svg></div>
+          <h3>Lokale Kryotherapie</h3>
+          <p>Gezielte Kälteanwendung an der betroffenen Stelle zur Linderung von Schmerzen und Entzündungen – nach Verletzungen, bei Überlastung und zur Regeneration im Sport.</p>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3>Nicht sicher, was passt?</h3>
+          <p>Rufen Sie an oder schreiben Sie mir Ihre Beschwerden – gemeinsam finden wir den passenden Termin und das richtige Vorgehen.<br><br><a href="#termin">Termin anfragen →</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="ueber-mich">
+    <div class="wrap">
+      <div class="about-visual"><img src="../img/emblem.png" alt=""></div>
+      <div>
+        <span class="eyebrow">Über mich</span>
+        <h2>Individuelle Betreuung für jeden Patienten</h2>
+        <p>Mein Name ist Martin Bandžuch, ich bin Physiotherapeut. In meiner Praxis in Domažlice behandle ich Patienten mit Beschwerden des Bewegungsapparats, nach Verletzungen und Operationen sowie Menschen mit Gleichgewichtsstörungen und Schwindel.</p>
+        <p>Für jede Behandlung nehme ich mir ausreichend Zeit. Zuerst finde ich heraus, woher die Beschwerden wirklich kommen, und erst dann wähle ich die passenden Methoden – von manueller Therapie und Übungen bis zur gerätegestützten Behandlung.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><b>Gründliche Untersuchung</b> – ich suche die Ursache, nicht nur die schmerzende Stelle.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><b>Übungen für zu Hause</b> – verständlich erklärt, damit Sie selbstständig weitermachen können.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><b>Moderne Geräte</b> – Stoßwelle, Laser und Kryotherapie dort, wo sie sinnvoll sind.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="ablauf">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ablauf</span>
+        <h2>Ihr erster Besuch</h2>
+      </div>
+      <ol class="step-list">
+        <li><h3>Terminvereinbarung</h3><p>Rufen Sie an, schreiben Sie eine E-Mail oder nutzen Sie das Formular. Wir vereinbaren einen Termin, der Ihnen passt.</p></li>
+        <li><h3>Untersuchung</h3><p>Wir besprechen Ihre Beschwerden und Vorgeschichte, anschließend untersuche ich Bewegung und Haltung.</p></li>
+        <li><h3>Therapie</h3><p>Ich erstelle einen Behandlungsplan und wir beginnen mit der Therapie – manuell, mit Übungen oder mit Geräten.</p></li>
+        <li><h3>Übungen für zu Hause</h3><p>Sie bekommen Übungen mit, die Ihre Rückkehr in den Alltag beschleunigen.</p></li>
+      </ol>
+      <p style="margin-top:28px;color:var(--muted)">Bitte bringen Sie zum ersten Termin bequeme Kleidung, ein Handtuch und gegebenenfalls ärztliche Befunde mit.</p>
+    </div>
+  </section>
+
+  <section class="booking" id="termin">
+    <div class="wrap">
+      <aside class="sec-head">
+        <span class="eyebrow">Termin</span>
+        <h2>Termin online anfragen</h2>
+        <p>Füllen Sie das Formular aus und ich melde mich mit einem Terminvorschlag – in der Regel innerhalb eines Werktages.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Der Termin gilt erst nach meiner Bestätigung per Telefon, SMS oder E-Mail.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Eilig? Am schnellsten geht es telefonisch unter <a href="tel:+420736412754">+420 736 412 754</a>.</span></li>
+        </ul>
+      </aside>
+
+      <form class="book" id="bookForm" novalidate>
+        <!-- Web3Forms: klíč získáte zdarma na https://web3forms.com zadáním e-mailu martinbandzuch@seznam.cz -->
+        <input type="hidden" name="access_key" value="VLOZTE-WEB3FORMS-KLIC">
+        <input type="hidden" name="subject" value="Nová žádost o termín (NĚMECKY) – web REHA Bandžuch">
+        <input type="hidden" name="Jazyk" value="němčina (DE verze webu)">
+        <input type="hidden" name="from_name" value="Web REHA Bandžuch">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field">
+          <label for="f-name">Vor- und Nachname <span class="req">*</span></label>
+          <input id="f-name" name="Jméno" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Telefon <span class="req">*</span></label>
+          <input id="f-phone" name="Telefon" type="tel" autocomplete="tel" inputmode="tel" required placeholder="z. B. +49 151 1234567">
+        </div>
+        <div class="field">
+          <label for="f-email">E-Mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-service">Leistung</label>
+          <select id="f-service" name="Služba">
+            <option value="Nevím – poradíme se">Weiß nicht – bitte beraten</option>
+            <option value="Fyzioterapie">Physiotherapie</option>
+            <option value="Vestibulární rehabilitace">Vestibuläre Rehabilitation</option>
+            <option value="Rázová vlna">Stoßwellentherapie</option>
+            <option value="Laser">Lasertherapie</option>
+            <option value="Lokální kryoterapie">Lokale Kryotherapie</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="f-time">Wann passt es Ihnen?</label>
+          <input id="f-time" name="Preferovaný termín" type="text" placeholder="z. B. Dienstag oder Donnerstag nachmittags, ab 14.12.">
+        </div>
+        <div class="field full">
+          <label for="f-msg">Wobei brauchen Sie Hilfe?</label>
+          <textarea id="f-msg" name="Popis potíží" placeholder="Beschreiben Sie kurz Ihre Beschwerden und ob Sie eine ärztliche Verordnung haben."></textarea>
+        </div>
+        <label class="consent">
+          <input type="checkbox" id="f-consent" required>
+          <span>Ich stimme der Verarbeitung meiner personenbezogenen Daten zum Zweck der Terminvereinbarung zu. <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> <span class="req" style="color:#c0392b">*</span></span>
+        </label>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        <div class="form-foot">
+          <button type="submit" class="btn btn-primary" id="formBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Anfrage senden</button>
+          <small>Mit <span style="color:#c0392b">*</span> markierte Felder sind Pflichtfelder.</small>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap">
+      <div class="contact-card">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Termin vereinbaren</h2>
+        <a class="phone" href="tel:+420736412754">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+          +420 736 412 754</a>
+        <ul class="info">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span>Baldovská 583<br>344 01 Domažlice (Taus)<br>Tschechien<br><a href="https://www.google.com/maps/dir/?api=1&destination=Baldovsk%C3%A1%20583%2C%20344%2001%20Doma%C5%BElice" target="_blank" rel="noopener">Route in Google Maps</a></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:martinbandzuch@seznam.cz">martinbandzuch@seznam.cz</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Sprechzeiten: nach telefonischer Vereinbarung</span></li>
+        </ul>
+        <div class="note">Wenn ich gerade nicht ans Telefon gehen kann (Behandlung), rufe ich zurück – oder schicken Sie mir eine SMS. Aus Deutschland wählen Sie bitte die Vorwahl +420.</div>
+      </div>
+      <div class="map">
+        <iframe title="Karte – Baldovská 583, Domažlice" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Baldovsk%C3%A1%20583%2C%20344%2001%20Doma%C5%BElice&z=16&hl=de&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>REHA Martin Bandžuch</b> · Physiotherapiepraxis · Baldovská 583, Domažlice, Tschechien</div>
+    <div><a href="tel:+420736412754">+420 736 412 754</a> · <a href="mailto:martinbandzuch@seznam.cz">martinbandzuch@seznam.cz</a> · <a href="datenschutz.html">Datenschutz</a></div>
+    <div class="credit">Created by <a href="https://pckucera.cz" target="_blank" rel="noopener">pckucera.cz</a></div>
+  </div>
+</footer>
+
+<a class="btn btn-primary callbar" href="tel:+420736412754">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+  Anrufen &amp; Termin vereinbaren</a>
+
+<script>
+  const b=document.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')}));
+
+  // Terminformular (Web3Forms)
+  const f=document.getElementById('bookForm'),msg=document.getElementById('formMsg'),btn=document.getElementById('formBtn');
+  const show=(t,ok)=>{msg.textContent=t;msg.className='form-msg '+(ok?'ok':'err')};
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const name=f.querySelector('#f-name'),phone=f.querySelector('#f-phone'),email=f.querySelector('#f-email');
+    if(!name.value.trim()){show('Bitte geben Sie Ihren Namen ein.');name.focus();return}
+    if(phone.value.replace(/\D/g,'').length<9){show('Bitte geben Sie eine gültige Telefonnummer ein.');phone.focus();return}
+    if(email.value && !email.checkValidity()){show('Die E-Mail-Adresse scheint nicht korrekt zu sein.');email.focus();return}
+    if(!f.querySelector('#f-consent').checked){show('Für das Absenden ist Ihre Einwilligung zur Datenverarbeitung erforderlich.');return}
+    if(f.access_key.value.startsWith('VLOZTE')){show('Das Formular ist noch nicht aktiv. Bitte vereinbaren Sie einen Termin telefonisch unter +420 736 412 754.');return}
+    btn.disabled=true;const label=btn.lastChild.textContent;btn.lastChild.textContent=' Wird gesendet…';
+    try{
+      const data=Object.fromEntries(new FormData(f));
+      if(data.email) data.replyto=data.email;
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const j=await r.json();
+      if(r.ok&&j.success){f.reset();show('Vielen Dank, Ihre Anfrage wurde gesendet. Ich melde mich und bestätige den Termin.',true)}
+      else throw new Error(j.message);
+    }catch(err){show('Das Senden ist fehlgeschlagen. Bitte versuchen Sie es erneut oder rufen Sie an: +420 736 412 754.')}
+    finally{btn.disabled=false;btn.lastChild.textContent=label}
+  });
+</script>
+</body>
+</html>
