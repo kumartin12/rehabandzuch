@@ -30,7 +30,8 @@
     "postalCode": "344 01",
     "addressLocality": "Domažlice",
     "addressCountry": "CZ"
-  }
+  },
+  "openingHours": ["Tu,Th,Fr 07:30-18:00", "We 13:00-18:00"]
 }
 </script>
 <style>
@@ -177,6 +178,9 @@
   .info li{display:flex;gap:14px;align-items:flex-start;color:rgba(255,255,255,.9)}
   .info svg{flex:none;width:22px;height:22px;color:var(--sky);margin-top:3px}
   .info a{color:#fff}
+  .hours dl{display:grid;grid-template-columns:auto auto;gap:3px 28px;justify-content:start;margin:8px 0}
+  .hours dd{margin:0;font-variant-numeric:tabular-nums}
+  .hours small{color:rgba(255,255,255,.75);font-size:.92rem}
   .note{margin-top:auto;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.07);font-size:.98rem;color:rgba(255,255,255,.85)}
   .map{border-radius:24px;overflow:hidden;min-height:420px;border:1px solid var(--line);background:var(--paper)}
   .map-consent{min-height:420px;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;text-align:center;color:var(--ink,#1a2a3a)}
@@ -492,7 +496,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
             <a href="mailto:martinbandzuch@seznam.cz">martinbandzuch@seznam.cz</a></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Sprechzeiten: nach telefonischer Vereinbarung</span></li>
+            <div class="hours"><b>Sprechzeiten</b><dl><dt>Montag</dt><dd>geschlossen</dd><dt>Dienstag</dt><dd>7:30–18:00</dd><dt>Mittwoch</dt><dd>13:00–18:00</dd><dt>Donnerstag</dt><dd>7:30–18:00</dd><dt>Freitag</dt><dd>7:30–18:00</dd><dt>Samstag, Sonntag</dt><dd>geschlossen</dd></dl><small>Bitte vereinbaren Sie immer vorab einen Termin.</small></div></li>
         </ul>
         <div class="note">Wenn ich gerade nicht ans Telefon gehen kann (Behandlung), rufe ich zurück – oder schicken Sie mir eine SMS. Aus Deutschland wählen Sie bitte die Vorwahl +420.</div>
       </div>
